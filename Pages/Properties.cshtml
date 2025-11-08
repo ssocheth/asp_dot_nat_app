@@ -1,0 +1,101 @@
+@page
+@model PropertiesModel
+@{
+    ViewData["Title"] = "Available Properties";
+}
+
+<div class="container mt-4">
+    <h1 class="mb-4">Available Properties</h1>
+    
+    <!-- Search and Filter Section -->
+    <div class="row mb-4">
+        <div class="col-md-12">
+            <div class="card">
+                <div class="card-body">
+                    <form method="get">
+                        <div class="row">
+                            <div class="col-md-3 mb-3">
+                                <label for="price-range">Price Range</label>
+                                <select class="form-select" id="price-range" name="priceRange">
+                                    <option value="">All Prices</option>
+                                    <option value="0-500000">Under $500,000</option>
+                                    <option value="500000-1000000">$500,000 - $1,000,000</option>
+                                    <option value="1000000+">$1,000,000+</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="property-type">Property Type</label>
+                                <select class="form-select" id="property-type" name="propertyType">
+                                    <option value="">All Types</option>
+                                    <option value="house">House</option>
+                                    <option value="apartment">Apartment</option>
+                                    <option value="condo">Condo</option>
+                                    <option value="land">Land</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="bedrooms">Bedrooms</label>
+                                <select class="form-select" id="bedrooms" name="bedrooms">
+                                    <option value="">Any</option>
+                                    <option value="1">1+</option>
+                                    <option value="2">2+</option>
+                                    <option value="3">3+</option>
+                                    <option value="4">4+</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label for="location">Location</label>
+                                <input type="text" class="form-control" id="location" name="location" placeholder="Enter city or ZIP">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Search Properties</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Properties Grid -->
+    <div class="row">
+        @for (int i = 1; i <= 6; i++)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://picsum.photos/600/400?random=@i" class="card-img-top" alt="Property @i">
+                    <div class="card-body">
+                        <h5 class="card-title">Beautiful Property @i</h5>
+                        <p class="card-text text-primary fw-bold">$@(Random.Shared.Next(300, 999).ToString("###,###,000"))</p>
+                        <div class="property-features mb-3">
+                            <p class="mb-2">
+                                <i class="fas fa-map-marker-alt"></i> Sample Location @i
+                            </p>
+                            <p class="mb-2">
+                                <i class="fas fa-bed"></i> @(Random.Shared.Next(2, 6)) Beds
+                                <i class="fas fa-bath ms-3"></i> @(Random.Shared.Next(1, 4)) Baths
+                            </p>
+                            <p class="mb-2">
+                                <i class="fas fa-ruler-combined"></i> @(Random.Shared.Next(1000, 4000)) sq.ft
+                            </p>
+                        </div>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+    <!-- Pagination -->
+    <nav aria-label="Page navigation" class="mt-4">
+        <ul class="pagination justify-content-center">
+            <li class="page-item disabled">
+                <a class="page-link" href="#" tabindex="-1">Previous</a>
+            </li>
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item">
+                <a class="page-link" href="#">Next</a>
+            </li>
+        </ul>
+    </nav>
+</div>

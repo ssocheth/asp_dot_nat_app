@@ -1,10 +1,98 @@
 ﻿@page
 @model IndexModel
 @{
-    ViewData["Title"] = "Home page";
+    ViewData["Title"] = "Welcome to Mekong Realtor";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="hero-section position-relative mb-5">
+    <div class="hero-image" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1920&q=80'); height: 600px; background-size: cover; background-position: center;">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-12 text-center text-white">
+                    <h1 class="display-3 fw-bold">Find Your Dream Home</h1>
+                    <p class="lead">Discover the perfect property with our expert guidance</p>
+                    <a href="/Properties" class="btn btn-primary btn-lg mt-3">View Properties</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mb-5">
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body text-center">
+                    <i class="fas fa-home fa-3x text-primary mb-3"></i>
+                    <h3>Buy a Home</h3>
+                    <p>Find your place with an immersive photo experience and the most listings.</p>
+                    <a href="/Properties" class="btn btn-outline-primary">Search Homes</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body text-center">
+                    <i class="fas fa-dollar-sign fa-3x text-primary mb-3"></i>
+                    <h3>Sell a Home</h3>
+                    <p>Get your home's value and connect with a local agent to get started.</p>
+                    <a href="/Contact" class="btn btn-outline-primary">Get Started</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body text-center">
+                    <i class="fas fa-user-tie fa-3x text-primary mb-3"></i>
+                    <h3>Meet Our Agents</h3>
+                    <p>Connect with our experienced real estate professionals.</p>
+                    <a href="/Agents" class="btn btn-outline-primary">View Agents</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="featured-properties bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Featured Properties</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Property 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Luxury Villa</h5>
+                        <p class="card-text">$1,200,000</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Beverly Hills, CA</p>
+                        <p><i class="fas fa-bed"></i> 4 Beds | <i class="fas fa-bath"></i> 3 Baths</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Property 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Modern Apartment</h5>
+                        <p class="card-text">$450,000</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Downtown, NY</p>
+                        <p><i class="fas fa-bed"></i> 2 Beds | <i class="fas fa-bath"></i> 2 Baths</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Property 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Family Home</h5>
+                        <p class="card-text">$750,000</p>
+                        <p><i class="fas fa-map-marker-alt"></i> San Francisco, CA</p>
+                        <p><i class="fas fa-bed"></i> 3 Beds | <i class="fas fa-bath"></i> 2.5 Baths</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
