@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("razor-page")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c09e61d62a89cef5fbb76f3bfc00d93a41a767dc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c4c0472cb6679851bb554387d38cb57ed7730b5")]
 [assembly: System.Reflection.AssemblyProductAttribute("razor-page")]
 [assembly: System.Reflection.AssemblyTitleAttribute("razor-page")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
